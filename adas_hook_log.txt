@@ -1,0 +1,165 @@
+[2026-10-08 19:19:00] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:19:04] FATIGUE_WARNING L1 (yawning) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:19:05] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:19:13] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:19:15] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:19:22] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:19:24] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:19:32] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:19:41] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:19:48] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:19:50] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:03] FATIGUE_WARNING L1 (slow blinks) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:20:05] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:11] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:20:13] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-08 19:20:13] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:15] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:20:15] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:18] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:20:19] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-08 19:20:20] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:30] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:20:32] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:20:39] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:20:41] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:20:51] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:20:51] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:21:00] FATIGUE_WARNING L1 (slow blinks) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:21:21] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:21:26] FATIGUE_WARNING L1 (slow blinks) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:21:46] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:21:48] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-08 19:21:51] DROWSY L4 (unresponsive (eyes closed)) -> Simulated action: Driver unresponsive: begin controlled deceleration and stop in lane (simulated).
+[2026-10-08 19:21:53] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:21:57] FATIGUE_WARNING L1 (rising PERCLOS 18%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:08] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:22:09] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-08 19:22:12] DROWSY L4 (unresponsive (eyes closed)) -> Simulated action: Driver unresponsive: begin controlled deceleration and stop in lane (simulated).
+[2026-10-08 19:22:13] DROWSY L2 (repeated yawning (3)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:22:34] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:22:39] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:42] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:22:42] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:43] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:22:43] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:43] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:22:46] DISTRACTED L1 (eyes looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:49] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:22:55] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-08 19:22:58] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:23:22] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:23:35] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:23:39] DISTRACTED L3 (looking sideways) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-08 19:23:40] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:23:42] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:23:48] FATIGUE_WARNING L2 (yawning) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-08 19:23:49] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-08 19:23:54] FATIGUE_WARNING L2 (slow blinks) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-09 11:07:41] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:07:43] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:07:43] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:07:44] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:07:46] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-09 11:08:04] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:08:12] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:08:16] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:08:19] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:08:20] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:08:26] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:08:27] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-09 11:08:52] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:08:53] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-09 11:08:54] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:08:54] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-09 11:08:59] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:09:00] DRIVER_ABSENT L3 (no face / camera blocked) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-09 11:09:00] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-09 11:09:05] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-09 11:09:07] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:17:01] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:17:25] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:17:26] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-11 19:17:28] FATIGUE_WARNING L1 (rising PERCLOS 17%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:17:34] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:17:34] FATIGUE_WARNING L1 (rising PERCLOS 15%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:17:35] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:17:35] FATIGUE_WARNING L1 (rising PERCLOS 15%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:17:36] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:17:54] FATIGUE_WARNING L1 (rising PERCLOS 15%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:17:54] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:17:55] FATIGUE_WARNING L1 (rising PERCLOS 23%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:05] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:18:07] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-11 19:18:07] FATIGUE_WARNING L1 (rising PERCLOS 24%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:19] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:20] FATIGUE_WARNING L1 (rising PERCLOS 18%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:21] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:18:27] FATIGUE_WARNING L1 (rising PERCLOS 15%) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:29] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:18:29] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:20:26] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:20:27] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:20:54] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:20:55] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:22:06] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:22:08] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:22:10] DROWSY L3 (microsleep) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-11 19:22:10] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:22:11] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:22:13] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:23:02] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:23:03] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:03] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:23:04] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:07] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:23:11] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:23:12] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:16] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-11 19:23:16] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:18] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:23:42] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:43] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-11 19:23:43] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-11 19:23:44] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:20:09] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:06] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:12] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:50:17] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:26] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:50:28] DRIVER_ABSENT L3 (no face / camera blocked) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-15 12:50:28] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:50:29] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:50:33] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:40] DROWSY L2 (eyes closed) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:50:41] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:46] DISTRACTED L1 (face not visible (turned away?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:50:52] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:50:59] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:51:01] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:51:07] DISTRACTED L1 (head down/up (phone?)) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:51:10] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:51:13] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:51:14] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:51:18] DRIVER_ABSENT L3 (no face / camera blocked) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-15 12:51:19] DISTRACTED L1 (looking sideways) -> Simulated action: Early warning: increase lane-keep assist sensitivity.
+[2026-10-15 12:51:24] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:51:26] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:51:28] DISTRACTED L3 (looking sideways) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-15 12:51:31] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:51:36] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:51:43] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:51:50] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:51:52] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:51:54] DISTRACTED L3 (looking sideways) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-15 12:51:59] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:52:01] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:52:40] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:52:41] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:52:42] DISTRACTED L2 (head down/up (phone?)) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:52:46] ALERT -> Simulated action: ADAS settings restored to normal.
+[2026-10-15 12:53:01] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:53:06] DRIVER_ABSENT L4 (no face / camera blocked) -> Simulated action: Driver unresponsive: begin controlled deceleration and stop in lane (simulated).
+[2026-10-15 12:53:09] DISTRACTED L3 (looking sideways) -> Simulated action: Danger: increase following distance, prepare hazard lights, limit acceleration.
+[2026-10-15 12:53:11] DISTRACTED L2 (looking sideways) -> Simulated action: Drowsy/distracted: tighten adaptive cruise following-distance tolerance, raise lane-keep assist sensitivity.
+[2026-10-15 12:53:13] ALERT -> Simulated action: ADAS settings restored to normal.
